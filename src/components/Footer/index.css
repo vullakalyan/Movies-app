@@ -1,0 +1,24 @@
+.footer_unorder_list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 0px;
+  margin: 0px;
+  list-style-type: none;
+  width: 100%;
+  font-size: clamp(14px, 5vw, 30px);
+  color: #fff;
+}
+.footer_container_unique {
+  display: flex;
+  justify-content: center;
+  color: #fff;
+  align-items: center;
+  flex-direction: column;
+  margin: 10px 0;
+ 
+  background-color: #181818;
+  height: 200px;
+}
+

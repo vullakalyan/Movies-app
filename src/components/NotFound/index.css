@@ -1,0 +1,17 @@
+.not_found_container {
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+  color: #ffffff;
+  min-height: 100vh;
+  background-image: url('https://res.cloudinary.com/dopqhy0d4/image/upload/v1772278150/93955cfc4c28572ced55c420bbcd234b14c68813_1_oklbjb.jpg');
+}
+.button_link{
+  text-decoration: none;
+}

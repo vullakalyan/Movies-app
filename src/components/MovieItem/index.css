@@ -1,0 +1,25 @@
+/* Mobile */
+.movie-card {
+  margin: 0px 20px;
+  height: 60px;
+  width: 90px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+@media screen and (min-width: 768px) {
+  .movie-card {
+    height: 90px;
+    width: 130px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .movie-card {
+    height: 170px;
+    width: 245px;
+  }
+}
+.movie-poster {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}

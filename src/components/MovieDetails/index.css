@@ -1,0 +1,67 @@
+.movies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.similar-heading {
+  color: white;
+  margin: 20px;
+}
+.loader_movieDetails,
+.failure_movieDetails {
+  padding: 30px;
+  height: 100vh;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: red;
+  gap: 10px;
+  background-color: #181818;
+}
+.running_time_container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.Genres {
+  font-weight: 600px;
+  color: #94a3b8;
+}
+.genresDetails_container {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 40px;
+  gap: 16px;
+  background-color: #181818;
+}
+.genres_list_container {
+  color: #ffffff;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  font-size: 16px;
+}
+li {
+  margin: 8px 0;
+}
+p {
+  color: #ffffff;
+  font-size: 16px;
+}
+.spane_censor_rating {
+  margin: 7px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+  padding: 5px 10px;
+  text-align: center;
+  color: #ffffff;
+  background-color: transparent;
+}
+.heading {
+  margin: -6px 0;
+}

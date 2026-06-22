@@ -1,0 +1,64 @@
+:root {
+  /* Headings */
+  --fs-h1: clamp(2rem, 1.8rem + 3vw, 3.5rem);
+  /* 32px → 56px */
+  --fs-h2: clamp(1.5rem, 1.4rem + 2vw, 2.5rem);
+  /* 24px → 40px */
+  --fs-h3: clamp(1.25rem, 1.2rem + 1.5vw, 2rem);
+  /* 20px → 32px */
+  --fs-h4: clamp(1.15rem, 1rem + 0.6vw, 1.6rem);
+  /* Body text */
+  --fs-p: clamp(1rem, 1rem + 0.4vw, 1.3rem);
+  /* 16px → 18px */
+
+  /* Line heights */
+  --lh-heading: 1.2;
+  --lh-body: 1.42;
+
+  /* Font weights */
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+}
+
+body {
+  font-size: var(--fs-p);
+  line-height: var(--lh-body);
+  font-weight: var(--fw-normal);
+  font-family: 'Roboto';
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-bold);
+  margin-bottom: 0.5em;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-bold);
+  margin-bottom: 0.5em;
+}
+
+h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-medium);
+  margin-bottom: 0.4em;
+}
+
+h4 {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-heading);
+  font-weight: var(--fw-medium);
+  margin-bottom: 0.4em;
+}
+
+p {
+  font-size: var(--fs-p);
+  line-height: var(--lh-body);
+  margin-bottom: 1em;
+  letter-spacing: normal;
+}

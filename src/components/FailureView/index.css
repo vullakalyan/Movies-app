@@ -1,0 +1,8 @@
+.alert_icon {
+  color: #d81f26;
+}
+.failure_image_for_home_alert {
+  width: clamp(40px, 20vw, 50px);
+  height: auto;
+  object-fit: contains;
+}

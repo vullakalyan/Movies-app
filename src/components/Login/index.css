@@ -1,0 +1,137 @@
+/* Login Page Container */
+.showing_password_container {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-bottom: 5px;
+}
+label {
+  cursor: pointer;
+}
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 7px;
+  text-align: center;
+  color: black;
+}
+
+.login-container {
+  min-height: 100vh;
+  background-color: #131313;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  padding: 0 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .login-container {
+    background-image: url('https://i.postimg.cc/tqSpnKDr/8ccaf66f19edc15e3aa6b6a1301fd6667bf2509e-(2).jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    padding: 0 20px;
+  }
+}
+/* Logo */
+.login-logo {
+  align-self: flex-start;
+  margin: 10px;
+  width: clamp(80px, 30vw, 150px);
+  top: 0;
+  left: 0;
+  position: absolute;
+  border-radius: 6px;
+}
+
+/* Form */
+.login-form {
+  margin-top: 30px;
+  width: 90%;
+  max-width: 600px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+.login-label {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Input */
+.login-input {
+  height: 30px;
+  background-color: #333333;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  outline: none;
+  width: 100%;
+}
+
+/* Button */
+.login-button {
+  padding: 12px 20px;
+  background-color: #e50914;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.login-button:hover {
+  opacity: 0.9;
+}
+
+/* Error Message */
+.error-message {
+  color: #ff0b37;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media screen and (max-width: 576px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+
+  .login-logo {
+    width: 120px;
+  }
+}
+.movieHeading {
+  font-family: Oswald;
+  color: #e50914;
+  align-self: flex-start;
+  margin-bottom: 30px;
+}
+.Login {
+  width: 100%;
+  color: #ffffff;
+}
+@media screen and (min-width: 768px) {
+  .Login {
+    text-align: center;
+  }
+}

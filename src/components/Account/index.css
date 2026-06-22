@@ -1,0 +1,61 @@
+.logoutButton_uniquely {
+  color: #ffffff;
+  background-color: #e50914;
+  cursor: pointer;
+}
+button{
+  padding: 10px 20px;
+}
+.Account_container_background {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff;
+  font-family: 'Roboto';
+  padding: 16px;
+  min-height: 90vh;
+}
+.Account_container {
+  width: 100%;
+  max-width: 80%;
+}
+.horizental_line {
+  height: 2px;
+  width: 100%;
+  color: #cbd5e1;
+}
+.Member_ship {
+  color: #94a3b8;
+  font-weight: 600;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.rahulMail {
+  margin: 7px 0;
+  color: #1e293b;
+  font-size: 23px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  font-weight: 400;
+}
+@media screen and (max-width: 568px) {
+  .rahulMail {
+    margin: 3px 0;
+  }
+}
+.rahulPassword {
+  color: #64748b;
+  font-size: 23px;
+  font-weight: 400;
+}
+.Ultra {
+  border: 1px solid black;
+  padding: 2px;
+  border-radius: 3px;
+  text-align: center;
+}

@@ -1,0 +1,19 @@
+.search_image_empty_container {
+  text-align: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #181818;
+  color: #ffffff;
+  font-family: 'Roboto';
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+}
+.empty_search_image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+}
